@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    background-color: blanchedalmond;
+}
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+img:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
